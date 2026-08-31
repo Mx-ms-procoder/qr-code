@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+
+# Local runtime and debug output
+qr_debug/
+
+# Local secrets and virtual environments
+.env
+.env.*
+.venv/
+venv/
+
+# Editor and OS metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
