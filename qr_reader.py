@@ -733,10 +733,10 @@ class QrReaderApp:
                 if not os.environ.get("TWILIO_AUTH_TOKEN", "").strip():
                     raise ValueError("TWILIO_AUTH_TOKEN is not set.")
                 if not normalize_phone_number(self.twilio_from_var.get()):
-                    raise ValueError("Twilio From must be an E.164 number, e.g. +49123456789.")
+                    raise ValueError("Twilio From must be an E.164 number, e.g. +12025550123.")
                 fallback_number = self.sms_number_var.get()
                 if fallback_number and not normalize_phone_number(fallback_number):
-                    raise ValueError("SMS number must be E.164 when set, e.g. +49123456789.")
+                    raise ValueError("SMS number must be E.164 when set, e.g. +12025550123.")
         except (ValueError, KeyError) as exc:
             messagebox.showerror("Invalid settings", str(exc))
             return
